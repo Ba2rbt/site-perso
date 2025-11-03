@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>transfert</title>
+    <link rel="stylesheet" type="text/css" href="transfert.css" />
+    <link rel="stylesheet" type="text/css" href="fansite.css" />
+  </head>
+  <body class="with-floating-header">
+    <!-- En-tête flottant commun -->
+    <div class="floating-header">
+      <button
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="site-nav"
+        id="navToggle"
+      >
+        ☰ Menu
+      </button>
+      <nav id="site-nav" class="is-collapsed">
+        <ul>
+          <li><a href="Arsenal-Fan.html">Accueil</a></li>
+          <li><a href="transfert.html">Transferts</a></li>
+          <li><a href="perf.html">Performances Marquantes</a></li>
+          <li><a href="eclosions.html">Éclosions</a></li>
+          <li><a href="actualite.html">Actualité</a></li>
+          <li><a href="video.html">Vidéo</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="container">
+      <h2>Transferts majeurs</h2>
+
+      <h3>Arrivées</h3>
+      <table border="1">
+        <tr>
+          <th>Joueur</th>
+          <th>Poste</th>
+          <th>Club précédent</th>
+          <th>Montant estimé</th>
+        </tr>
+        <tr>
+          <td>David Raya</td>
+          <td>Gardien</td>
+          <td>Brentford</td>
+          <td>£27M</td>
+        </tr>
+        <tr>
+          <td>Riccardo Calafiori</td>
+          <td>Défenseur</td>
+          <td>Bologne</td>
+          <td>£33.6M (+bonus)</td>
+        </tr>
+        <tr>
+          <td>Kepa Arrizabalaga</td>
+          <td>Gardien</td>
+          <td>Chelsea</td>
+          <td>£5M</td>
+        </tr>
+        <tr>
+          <td>Martin Zubimendi</td>
+          <td>Milieu défensif</td>
+          <td>Real Sociedad</td>
+          <td>£56M</td>
+        </tr>
+      </table>
+
+      <h3>Départs notables</h3>
+      <table border="1">
+        <tr>
+          <th>Joueur</th>
+          <th>Poste</th>
+          <th>Destination</th>
+          <th>Formule</th>
+        </tr>
+        <tr>
+          <td>Mohamed Elneny</td>
+          <td>Milieu</td>
+          <td>Fin de contrat</td>
+          <td>Libre</td>
+        </tr>
+        <tr>
+          <td>Cédric Soares</td>
+          <td>Défenseur</td>
+          <td>Fin de contrat</td>
+          <td>Libre</td>
+        </tr>
+        <tr>
+          <td>Albert Sambi Lokonga</td>
+          <td>Milieu</td>
+          <td>Séville</td>
+          <td>Prêt</td>
+        </tr>
+        <tr>
+          <td>Nuno Tavares</td>
+          <td>Défenseur</td>
+          <td>Lazio</td>
+          <td>Prêt</td>
+        </tr>
+        <tr>
+          <td>Takehiro Tomiyasu</td>
+          <td>Défenseur</td>
+          <td>Contrat résilié</td>
+          <td>Libre</td>
+        </tr>
+      </table>
+    </div>
+
+    <!-- Script de bascule de la nav -->
+    <script>
+      (function () {
+        const toggleBtn = document.getElementById("navToggle");
+        const nav = document.getElementById("site-nav");
+        if (!toggleBtn || !nav) return;
+        let collapsed = true; // masqué par défaut
+        function update() {
+          nav.classList.toggle("is-collapsed", collapsed);
+          toggleBtn.setAttribute("aria-expanded", String(!collapsed));
+        }
+        toggleBtn.addEventListener("click", () => {
+          collapsed = !collapsed;
+          update();
+        });
+        update();
+      })();
+    </script>
+  </body>
+</html>

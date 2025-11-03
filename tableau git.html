@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Commandes Git - Référence</title>
+    <link rel="stylesheet" href="tableau.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Référence des Commandes Git</h1>
+
+      <table class="git-commands-table">
+        <thead>
+          <tr>
+            <th>Commandes</th>
+            <th>Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>git init</code></td>
+            <td>Initialise un nouveau dépôt Git dans le répertoire courant</td>
+          </tr>
+          <tr>
+            <td><code>git clone &lt;url&gt;</code></td>
+            <td>Clone un dépôt distant vers votre machine locale</td>
+          </tr>
+          <tr>
+            <td><code>git add &lt;fichier&gt;</code></td>
+            <td>Ajoute un fichier à la zone de staging</td>
+          </tr>
+          <tr>
+            <td><code>git add .</code></td>
+            <td>Ajoute tous les fichiers modifiés à la zone de staging</td>
+          </tr>
+          <tr>
+            <td><code>git commit -m "message"</code></td>
+            <td>Crée un commit avec un message descriptif</td>
+          </tr>
+          <tr>
+            <td><code>git status</code></td>
+            <td>
+              Affiche l'état actuel du dépôt (fichiers modifiés, staged, etc.)
+            </td>
+          </tr>
+          <tr>
+            <td><code>git log</code></td>
+            <td>Affiche l'historique des commits</td>
+          </tr>
+          <tr>
+            <td><code>git log --oneline</code></td>
+            <td>Affiche l'historique des commits en format condensé</td>
+          </tr>
+          <tr>
+            <td><code>git push</code></td>
+            <td>Envoie les commits locaux vers le dépôt distant</td>
+          </tr>
+          <tr>
+            <td><code>git pull</code></td>
+            <td>Récupère et fusionne les changements du dépôt distant</td>
+          </tr>
+          <tr>
+            <td><code>git fetch</code></td>
+            <td>
+              Récupère les changements du dépôt distant sans les fusionner
+            </td>
+          </tr>
+          <tr>
+            <td><code>git branch</code></td>
+            <td>Liste toutes les branches locales</td>
+          </tr>
+          <tr>
+            <td><code>git branch &lt;nom&gt;</code></td>
+            <td>Crée une nouvelle branche</td>
+          </tr>
+          <tr>
+            <td><code>git checkout &lt;branche&gt;</code></td>
+            <td>Bascule vers une branche spécifique</td>
+          </tr>
+          <tr>
+            <td><code>git checkout -b &lt;nom&gt;</code></td>
+            <td>Crée une nouvelle branche et bascule dessus</td>
+          </tr>
+          <tr>
+            <td><code>git merge &lt;branche&gt;</code></td>
+            <td>Fusionne une branche dans la branche courante</td>
+          </tr>
+          <tr>
+            <td><code>git branch -d &lt;nom&gt;</code></td>
+            <td>Supprime une branche locale</td>
+          </tr>
+          <tr>
+            <td><code>git reset --soft HEAD~1</code></td>
+            <td>Annule le dernier commit en gardant les changements</td>
+          </tr>
+          <tr>
+            <td><code>git reset --hard HEAD~1</code></td>
+            <td>Annule le dernier commit et supprime les changements</td>
+          </tr>
+          <tr>
+            <td><code>git diff</code></td>
+            <td>Affiche les différences entre les fichiers modifiés</td>
+          </tr>
+          <tr>
+            <td><code>git diff --staged</code></td>
+            <td>Affiche les différences des fichiers en staging</td>
+          </tr>
+          <tr>
+            <td><code>git stash</code></td>
+            <td>Sauvegarde temporairement les changements non commités</td>
+          </tr>
+          <tr>
+            <td><code>git stash pop</code></td>
+            <td>Récupère les changements sauvegardés avec stash</td>
+          </tr>
+          <tr>
+            <td><code>git remote -v</code></td>
+            <td>Affiche les dépôts distants configurés</td>
+          </tr>
+          <tr>
+            <td><code>git remote add origin &lt;url&gt;</code></td>
+            <td>Ajoute un dépôt distant nommé "origin"</td>
+          </tr>
+          <tr>
+            <td><code>git tag &lt;nom&gt;</code></td>
+            <td>Crée un tag pour marquer une version</td>
+          </tr>
+          <tr>
+            <td><code>git show &lt;commit&gt;</code></td>
+            <td>Affiche les détails d'un commit spécifique</td>
+          </tr>
+          <tr>
+            <td><code>git revert &lt;commit&gt;</code></td>
+            <td>
+              Crée un nouveau commit qui annule les changements d'un commit
+            </td>
+          </tr>
+          <tr>
+            <td><code>git cherry-pick &lt;commit&gt;</code></td>
+            <td>Applique un commit spécifique à la branche courante</td>
+          </tr>
+          <tr>
+            <td><code>git config --global user.name "nom"</code></td>
+            <td>Configure le nom d'utilisateur global pour Git</td>
+          </tr>
+          <tr>
+            <td><code>git config --global user.email "email"</code></td>
+            <td>Configure l'email global pour Git</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </body>
+</html>

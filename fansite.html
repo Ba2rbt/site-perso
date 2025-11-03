@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" type="text/css" href="fansite.css" />
+    <title>Arsenal 2024/25 - Résumé de saison</title>
+  </head>
+  <body>
+    <header>
+      <h1>Arsenal FC - Saison 2024/25</h1>
+      <p><strong>Résumé de la saison août 2024 - juillet 2025</strong></p>
+
+      <!-- Bouton d'affichage/masquage de la navigation -->
+      <button
+        class="nav-toggle"
+        aria-expanded="true"
+        aria-controls="site-nav"
+        id="navToggle"
+      >
+        ☰ Menu
+      </button>
+
+      <nav id="site-nav">
+        <ul>
+          <li><a href="transfert.html">Transferts</a></li>
+          <li><a href="perf.html">Performances Marquantes</a></li>
+          <li><a href="eclosions.html">Éclosions</a></li>
+          <li><a href="actualite.html">Actualité</a></li>
+          <li><a href="video.html">Vidéo</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="resume-general">
+        <h2>Résumé général</h2>
+        <p>
+          Arsenal a vécu une saison 2024/25 intense, marquée par une nouvelle
+          place de dauphin en Premier League, une belle épopée en Ligue des
+          champions, des performances collectives solides, mais aussi des
+          frustrations offensives. L'équipe de Mikel Arteta a confirmé son
+          statut de prétendant au titre, sans toutefois parvenir à décrocher le
+          trophée tant convoité.
+        </p>
+      </section>
+
+      <section id="parcours-competitions">
+        <h2>Parcours en compétitions</h2>
+        <ul>
+          <li>
+            <strong>Premier League :</strong> 2e place, derrière Liverpool,
+            malgré une défense solide et une constance remarquable
+          </li>
+          <li>
+            <strong>Ligue des champions :</strong> Demi-finaliste, avec des
+            victoires marquantes contre le Real Madrid et le PSV, éliminé par le
+            PSG en demi-finale
+          </li>
+          <li><strong>FA Cup :</strong> Élimination dès le 3e tour</li>
+          <li><strong>League Cup :</strong> Demi-finaliste</li>
+        </ul>
+      </section>
+
+      <section id="analyse-tactique">
+        <h2>Analyse tactique et points faibles</h2>
+        <p>
+          Arsenal a affiché une assise défensive impressionnante, mais a
+          souffert d'un manque de réalisme offensif, aucun attaquant n'ayant
+          dépassé la barre des 10 buts en championnat. L'absence d'un buteur de
+          classe mondiale a été pointée comme le maillon faible de l'effectif,
+          poussant le club à chercher un renfort offensif majeur pour la saison
+          suivante.
+        </p>
+      </section>
+
+      <section id="matchs-marquants">
+        <h2>Matchs marquants</h2>
+        <ul>
+          <li>
+            <strong>Arsenal 3-0 Real Madrid :</strong> Victoire marquante en
+            Ligue des Champions à l'Emirates, portée par un grand Declan Rice
+          </li>
+          <li>
+            <strong>Arsenal 2-0 Manchester United :</strong> Victoire importante
+            en championnat
+          </li>
+          <li>
+            <strong>Arsenal 3-1 Brentford :</strong> Victoire en janvier marquée
+            par l'efficacité sur coups de pied arrêtés
+          </li>
+          <li>
+            <strong>Arsenal - Crystal Palace :</strong> Nul décevant alors que
+            l'équipe semblait penser à l'Europe
+          </li>
+        </ul>
+      </section>
+
+      <section id="bilan-saison">
+        <h2>Bilan de la saison</h2>
+        <p>
+          Arsenal a réalisé une saison 2024-2025 solide, confirmant sa place
+          parmi les meilleures équipes anglaises et européennes. Les Gunners ont
+          terminé deuxièmes de Premier League, restant longtemps en course pour
+          le titre mais cédant face à la régularité de Liverpool en fin de
+          saison. Leur parcours a été marqué par une défense solide, une
+          capacité à retourner des situations mal engagées et une efficacité sur
+          coups de pied arrêtés.
+        </p>
+
+        <p>
+          L'équipe de Mikel Arteta a montré du caractère, mais a parfois manqué
+          de tranchant offensif dans les moments décisifs. Malgré tout, la
+          saison reste très positive, avec une confirmation du projet de jeu et
+          l'éclosion de plusieurs jeunes talents intégrés dans la rotation.
+        </p>
+      </section>
+
+      <section id="conclusion">
+        <h2>Conclusion</h2>
+        <p>
+          La saison 2024/25 d'Arsenal a confirmé la montée en puissance du club
+          sous Arteta, avec une jeunesse prometteuse et une régularité
+          retrouvée. Malgré des progrès évidents, il reste encore un cap à
+          franchir pour décrocher les titres majeurs, notamment en recrutant un
+          attaquant de référence et en continuant à faire confiance aux jeunes
+          du centre de formation.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <hr />
+      <p>&copy; 2025 Arsenal FC Fansite</p>
+    </footer>
+
+    <!-- Script pour basculer l'affichage de la navigation -->
+    <script>
+      (function () {
+        const toggleBtn = document.getElementById("navToggle");
+        const nav = document.getElementById("site-nav");
+        if (!toggleBtn || !nav) return;
+
+        let collapsed = false;
+
+        function updateState() {
+          if (collapsed) {
+            nav.classList.add("is-collapsed");
+          } else {
+            nav.classList.remove("is-collapsed");
+          }
+          toggleBtn.setAttribute("aria-expanded", String(!collapsed));
+        }
+
+        toggleBtn.addEventListener("click", () => {
+          collapsed = !collapsed;
+          updateState();
+        });
+
+        const prefersReducedMotion = window.matchMedia(
+          "(prefers-reduced-motion: reduce)"
+        ).matches;
+        if (window.innerWidth < 768 && !prefersReducedMotion) {
+          collapsed = true;
+          updateState();
+        }
+      })();
+    </script>
+  </body>
+</html>
